@@ -10,6 +10,9 @@
 		CA06865C2F4CE187009BF0E4 /* ClockApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0686592F4CE187009BF0E4 /* ClockApp.swift */; };
 		CA06865D2F4CE187009BF0E4 /* LandingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA06865A2F4CE187009BF0E4 /* LandingView.swift */; };
 		CA06865E2F4CE187009BF0E4 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CA0686582F4CE187009BF0E4 /* Assets.xcassets */; };
+		CA0686612F4CE25E009BF0E4 /* WorldClockView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0686602F4CE25E009BF0E4 /* WorldClockView.swift */; };
+		CA0686652F4CE2A3009BF0E4 /* StopwatchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0686642F4CE2A3009BF0E4 /* StopwatchView.swift */; };
+		CA0686672F4CE2BF009BF0E4 /* AlarmsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0686662F4CE2BF009BF0E4 /* AlarmsView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -17,6 +20,9 @@
 		CA0686582F4CE187009BF0E4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		CA0686592F4CE187009BF0E4 /* ClockApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClockApp.swift; sourceTree = "<group>"; };
 		CA06865A2F4CE187009BF0E4 /* LandingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LandingView.swift; sourceTree = "<group>"; };
+		CA0686602F4CE25E009BF0E4 /* WorldClockView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorldClockView.swift; sourceTree = "<group>"; };
+		CA0686642F4CE2A3009BF0E4 /* StopwatchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StopwatchView.swift; sourceTree = "<group>"; };
+		CA0686662F4CE2BF009BF0E4 /* AlarmsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmsView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -60,6 +66,9 @@
 		CA06865F2F4CE1A0009BF0E4 /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				CA0686602F4CE25E009BF0E4 /* WorldClockView.swift */,
+				CA0686642F4CE2A3009BF0E4 /* StopwatchView.swift */,
+				CA0686662F4CE2BF009BF0E4 /* AlarmsView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -137,7 +146,10 @@
 			buildActionMask = 2147483647;
 			files = (
 				CA06865C2F4CE187009BF0E4 /* ClockApp.swift in Sources */,
+				CA0686612F4CE25E009BF0E4 /* WorldClockView.swift in Sources */,
 				CA06865D2F4CE187009BF0E4 /* LandingView.swift in Sources */,
+				CA0686672F4CE2BF009BF0E4 /* AlarmsView.swift in Sources */,
+				CA0686652F4CE2A3009BF0E4 /* StopwatchView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
